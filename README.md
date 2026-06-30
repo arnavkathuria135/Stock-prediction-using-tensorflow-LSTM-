@@ -193,13 +193,7 @@ This project demonstrates:
 - Keras Documentation
 
 ---
-
-## 👨‍💻 Author
-
-Developed as part of a Deep Learning learning project to understand the architecture, implementation, and applications of Long Short-Term Memory (LSTM) networks.
-
+Will try to create a frontend and using streamlit and connect both using fastAPI later in the future.
 ---
 
-## 📄 License
 
-This project is intended for educational purposes.
