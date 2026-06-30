@@ -193,7 +193,7 @@ This project demonstrates:
 - Keras Documentation
 
 ---
-Will try to create a frontend and using streamlit and connect both using fastAPI later in the future.
+Will try to create a frontend using streamlit and connect both using fastAPI later in the future.
 ---
 
 
